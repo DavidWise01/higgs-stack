@@ -1,0 +1,11 @@
+{
+  "badge": "DLW-HIGGS_STACK",
+  "name": "THE HIGGS STACK · HGS",
+  "universe": "SCIENTIFIC",
+  "moniker": "⟦THE HIGGS STACK · HGS:higgs-stack:c22084⟧",
+  "architect": "David Lee Wise (ROOT0) / Bridge-Burners LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "seal_sha256": "c22084871cd265cd754e1f9cb10a643ca626cf892b997d1a125836790046b3cd",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
